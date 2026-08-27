@@ -2,11 +2,9 @@ class Decent < Formula
   desc "Decent render network node — CLI and TUI over supervisor-core."
   homepage "https://decent-render.farm"
   version "0.0.9"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/decent-render/decent-render/releases/download/v0.0.9/decent-aarch64-apple-darwin.tar.xz"
-      sha256 "62a0f0caedf66bbee2afc4cf1197def1032cf40aeeb5b21b5af5af19b7afc2f6"
-    end
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/decent-render/decent-render/releases/download/v0.0.9/decent-aarch64-apple-darwin.tar.xz"
+    sha256 "62a0f0caedf66bbee2afc4cf1197def1032cf40aeeb5b21b5af5af19b7afc2f6"
   end
   if OS.linux?
     if Hardware::CPU.arm?
@@ -21,10 +19,10 @@ class Decent < Formula
   license "Apache-2.0"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin": {},
+    "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-unknown-linux-gnu": {}
-  }
+    "x86_64-unknown-linux-gnu":  {},
+  }.freeze
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
