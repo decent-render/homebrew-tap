@@ -1,19 +1,19 @@
 class Decent < Formula
   desc "Decent render network node — CLI and TUI over supervisor-core."
   homepage "https://decent-render.farm"
-  version "0.0.15"
+  version "0.0.16"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/decent-render/decent-render/releases/download/v0.0.15/decent-aarch64-apple-darwin.tar.xz"
-    sha256 "24a5bbc8b051140f0c0e215b4868d7ce3aa4a494a681d93f18754dddb065ca53"
+    url "https://github.com/decent-render/decent-render/releases/download/v0.0.16/decent-aarch64-apple-darwin.tar.xz"
+    sha256 "192dea263424e794aa33a15034e1db37e430ecdd49dcac19e54539b71226bbc9"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/decent-render/decent-render/releases/download/v0.0.15/decent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ff3ff6f763e138597b236b7dd2800d496ba7c1391afefd2ab56dc59423bf4df1"
+      url "https://github.com/decent-render/decent-render/releases/download/v0.0.16/decent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d8297d05f07bf7c4bc79a7fa41680afa674e0c42d918795c27147ced4d92a380"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/decent-render/decent-render/releases/download/v0.0.15/decent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8464e6551389727a6df4ec4fbb2ad9e91f9d8d1bc9766a27ae96f5399e988286"
+      url "https://github.com/decent-render/decent-render/releases/download/v0.0.16/decent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "253b7aa72cc39f2dd07954c5e3778dcb0e395279789dc01fa839c54904a8847e"
     end
   end
   license "Apache-2.0"
